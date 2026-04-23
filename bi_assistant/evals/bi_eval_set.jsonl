@@ -1,0 +1,3 @@
+{"id":"eval-001","query":"Show monthly sales trends and call out unusual drops.","expected_route":"analytics","rubric":{"groundedness":"TODO","completeness":"TODO","actionability":"TODO"}}
+{"id":"eval-002","query":"Compare Widget A and Widget C performance in West region.","expected_route":"analytics","rubric":{"groundedness":"TODO","completeness":"TODO","actionability":"TODO"}}
+{"id":"eval-003","query":"What BI approaches from the provided PDFs could improve our dashboard strategy?","expected_route":"retrieval_or_hybrid","rubric":{"citation_quality":"TODO","groundedness":"TODO","clarity":"TODO"}}

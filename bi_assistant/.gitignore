@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local env
+.env
+
+# Generated outputs
+outputs/charts/*
+outputs/logs/*
+outputs/examples/*
+!outputs/charts/.gitkeep
+!outputs/logs/.gitkeep
+!outputs/examples/.gitkeep
+
+# Processed data artifacts
+data/processed/*
+!data/processed/.gitkeep
